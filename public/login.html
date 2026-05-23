@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000091">
+  <title>Connexion — DGSI Messagerie</title>
+  <link rel="icon" href="/img/log_ina.png">
+  <link href="https://auth.defense.gouv.fr/auth/resources/gawe2/login/mindefconnect/build/static/css/main.858b1b67.css" rel="stylesheet">
+  <link href="https://auth.defense.gouv.fr/auth/resources/gawe2/login/mindefconnect/build/static/css/login.css" rel="stylesheet">
+  <link href="/css/app.css" rel="stylesheet">
+</head>
+<body data-page="login">
+  <header role="banner" class="fr-header dgsi-header dgsi-header--logos-only">
+    <div class="fr-header__body">
+      <div class="fr-container">
+        <div class="dgsi-logos" aria-label="DGSI et INA">
+          <img src="/img/tet.png" alt="Direction générale de la Sécurité intérieure" class="logo-dgsi">
+          <img src="/img/log_ina.png" alt="INA" class="logo-ina">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="login-page page-center" role="main" id="content">
+    <div class="fr-container">
+      <div class="login-card">
+        <h3>Se connecter</h3>
+        <div id="form-messages"></div>
+        <form id="login-form" autocomplete="on">
+          <div class="fr-input-group fr-mb-2v">
+            <label class="fr-label" for="email">Adresse e-mail</label>
+            <input id="email" name="email" class="fr-input" type="email" autocomplete="username" required placeholder="vous@dgsi.fr">
+          </div>
+          <div class="fr-input-group fr-mb-2v">
+            <label class="fr-label" for="password">Mot de passe</label>
+            <input class="fr-input" id="password" name="password" type="password" autocomplete="current-password" required placeholder="••••••••••">
+            <div class="fr-password__checkbox fr-checkbox-group fr-checkbox-group--sm fr-mt-1v">
+              <input aria-label="Afficher le mot de passe" id="password-show" type="checkbox" onclick="showPassword()">
+              <label class="fr-label" for="password-show">Afficher le mot de passe</label>
+            </div>
+          </div>
+          <button type="submit" class="fr-btn">Se connecter</button>
+        </form>
+        <p class="login-note">Accès réservé aux comptes autorisés. Contactez votre administrateur si vous n'avez pas d'identifiants.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="dgsi-footer" role="contentinfo">
+    <div class="fr-container">
+      <p>Messagerie sécurisée — DGSI</p>
+    </div>
+  </footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/auth-pages.js"></script>
+</body>
+</html>

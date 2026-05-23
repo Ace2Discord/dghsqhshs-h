@@ -1,0 +1,8 @@
+/**
+ * Alternative à account.txt — renommez en accounts.js à la racine du projet.
+ * Utilisé seulement si account.txt est absent ou vide.
+ */
+module.exports = [
+  { email: 'agent1@dgsi.fr', password: 'MonMotDePasse1', name: 'Agent Un' },
+  { email: 'agent2@dgsi.fr', password: 'MonMotDePasse2', name: 'Agent Deux' },
+];

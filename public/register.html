@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Créer un compte — DGSI Messagerie</title>
+  <link rel="icon" href="https://auth.defense.gouv.fr/auth/resources/gawe2/login/mindefconnect/build/static/img/log_ina.png">
+  <link href="https://auth.defense.gouv.fr/auth/resources/gawe2/login/mindefconnect/build/static/css/main.858b1b67.css" rel="stylesheet">
+  <link href="https://auth.defense.gouv.fr/auth/resources/gawe2/login/mindefconnect/build/static/css/login.css" rel="stylesheet">
+  <link href="/css/app.css" rel="stylesheet">
+</head>
+<body data-page="register">
+  <header role="banner" class="fr-header">
+    <div class="fr-header__body">
+      <div class="fr-container">
+        <div class="fr-header__brand">
+          <div class="fr-header__logo">
+            <img src="https://cdn.discordapp.com/attachments/1504621075298783272/1504633845381857411/960px-Logo_de_la_Direction_GC3ffA9nC3A9rale_de_la_SC3A9curitC3A9_IntC3A9rieure.svg.png" alt="Logo DGSI" width="120">
+          </div>
+          <div class="fr-header__service">
+            <p class="fr-header__service-title">Direction générale de la Sécurité intérieure</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="fr-pt-md-14v login-page" role="main">
+    <div class="fr-container fr-mb-md-14v">
+      <div class="fr-grid-row fr-grid-row--center">
+        <div class="fr-col-12 fr-col-md-8 fr-col-lg-6">
+          <div class="fr-container fr-background-alt--grey fr-py-10v fr-py-md-14v">
+            <div class="fr-px-4v">
+              <h3>Créer un compte</h3>
+              <p class="fr-text--sm">Mot de passe : 10 caractères min., majuscule, minuscule et chiffre.</p>
+              <div id="form-messages"></div>
+              <form id="register-form">
+                <div class="fr-input-group fr-mb-2v">
+                  <label class="fr-label" for="displayName">Nom complet</label>
+                  <input class="fr-input" id="displayName" name="displayName" required minlength="2" maxlength="80" autocomplete="name">
+                </div>
+                <div class="fr-input-group fr-mb-2v">
+                  <label class="fr-label" for="email">Email</label>
+                  <input class="fr-input" id="email" name="email" type="email" required autocomplete="email">
+                </div>
+                <div class="fr-input-group fr-mb-2v">
+                  <label class="fr-label" for="password">Mot de passe</label>
+                  <input class="fr-input" id="password" name="password" type="password" required autocomplete="new-password">
+                </div>
+                <div class="fr-input-group fr-mb-2v">
+                  <label class="fr-label" for="passwordConfirm">Confirmer le mot de passe</label>
+                  <input class="fr-input" id="passwordConfirm" name="passwordConfirm" type="password" required autocomplete="new-password">
+                </div>
+                <button type="submit" class="fr-btn">Créer mon compte</button>
+                <p class="fr-mt-2v"><a class="fr-link" href="/login.html">Déjà un compte ? Se connecter</a></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="fr-footer" role="contentinfo">
+    <div class="fr-container"><p class="fr-footer__bottom-copy">DGSI Messagerie</p></div>
+  </footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/auth-pages.js"></script>
+</body>
+</html>

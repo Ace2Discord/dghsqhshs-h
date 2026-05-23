@@ -1,0 +1,6 @@
+# Comptes autorisés — format : email:motdepasse
+# Optionnel nom affiché : email:motdepasse:Nom Complet
+# Copiez ce fichier en account.txt et modifiez les identifiants.
+
+agent1@dgsi.fr:MonMotDePasse1:Agent Un
+agent2@dgsi.fr:MonMotDePasse2:Agent Deux

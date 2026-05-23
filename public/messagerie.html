@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000091">
+  <title>Messagerie — DGSI</title>
+  <link rel="icon" href="/img/log_ina.png">
+  <link href="https://auth.defense.gouv.fr/auth/resources/gawe2/login/mindefconnect/build/static/css/main.858b1b67.css" rel="stylesheet">
+  <link href="/css/app.css" rel="stylesheet">
+</head>
+<body>
+  <header role="banner" class="fr-header dgsi-header dgsi-header--logos-only">
+    <div class="fr-header__body">
+      <div class="fr-container">
+        <div class="dgsi-logos" aria-label="DGSI et INA">
+          <img src="/img/tet.png" alt="Direction générale de la Sécurité intérieure" class="logo-dgsi">
+          <img src="/img/log_ina.png" alt="INA" class="logo-ina">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mail-page-wrap mail-app" role="main">
+    <div id="app-messages"></div>
+    <div class="user-bar">
+      <span>Connecté en tant que <strong id="user-email"></strong> — <span id="user-name"></span></span>
+      <button type="button" class="fr-btn fr-btn--sm fr-btn--secondary" id="btn-logout">Déconnexion</button>
+    </div>
+
+    <div class="mail-layout">
+      <nav class="mail-sidebar" aria-label="Navigation messagerie">
+        <p class="mail-sidebar-title">Menu</p>
+        <button type="button" class="fr-nav__link active" data-view="inbox">
+          <span class="nav-icon" aria-hidden="true">📥</span>
+          Réception
+          <span class="badge hidden" id="unread-badge">0</span>
+        </button>
+        <button type="button" class="fr-nav__link" data-view="sent">
+          <span class="nav-icon" aria-hidden="true">📤</span>
+          Envoyés
+        </button>
+        <button type="button" class="fr-nav__link compose-btn" data-view="compose">
+          <span class="nav-icon" aria-hidden="true">✏️</span>
+          Nouveau message
+        </button>
+      </nav>
+
+      <section class="mail-main">
+        <div id="view-inbox">
+          <h2>Boîte de réception</h2>
+          <ul class="mail-list" id="inbox-list"></ul>
+          <div class="empty-state hidden" id="inbox-empty">Aucun message pour le moment.</div>
+        </div>
+
+        <div id="view-sent" class="hidden">
+          <h2>Messages envoyés</h2>
+          <ul class="mail-list" id="sent-list"></ul>
+          <div class="empty-state hidden" id="sent-empty">Vous n'avez pas encore envoyé de message.</div>
+        </div>
+
+        <div id="view-compose" class="hidden">
+          <h2>Nouveau message</h2>
+          <p class="compose-hint">Collez du texte ou une image (Ctrl+V). Glissez-déposez des fichiers dans la zone ci-dessous.</p>
+          <form id="compose-form" class="mail-compose">
+            <div class="fr-input-group fr-mb-2v">
+              <label class="fr-label" for="compose-to">Destinataire</label>
+              <input class="fr-input" id="compose-to" name="to" type="email" required placeholder="collegue@dgsi.fr">
+            </div>
+            <div class="fr-input-group fr-mb-2v">
+              <label class="fr-label" for="compose-subject">Objet</label>
+              <input class="fr-input" id="compose-subject" name="subject" required maxlength="200" placeholder="Objet du message">
+            </div>
+            <div class="fr-input-group fr-mb-2v">
+              <label class="fr-label" for="compose-body">Message</label>
+              <textarea class="fr-input" id="compose-body" name="body" rows="10" placeholder="Rédigez votre message…"></textarea>
+            </div>
+            <div class="fr-input-group fr-mb-2v">
+              <label class="fr-label">Pièces jointes</label>
+              <div class="file-drop-zone" id="file-drop-zone">
+                <input id="compose-files" type="file" multiple accept="image/*,.pdf,.txt,.doc,.docx,.xls,.xlsx" aria-label="Choisir des fichiers">
+                <span class="drop-label">
+                  <span class="file-drop-icon">📎</span>
+                  <strong>Cliquez</strong> ou glissez vos fichiers ici<br>
+                  <small>Max. 5 fichiers · 10 Mo chacun</small>
+                </span>
+              </div>
+            </div>
+            <div class="file-preview hidden" id="file-preview"></div>
+            <button type="submit" class="fr-btn">Envoyer le message</button>
+          </form>
+        </div>
+
+        <div id="view-detail" class="hidden mail-detail">
+          <button type="button" class="fr-btn fr-btn--secondary fr-mb-2v" id="btn-back">← Retour à la liste</button>
+          <h2 id="detail-subject"></h2>
+          <div class="meta-block" id="detail-meta"></div>
+          <div class="body" id="detail-body"></div>
+          <div class="attachments-list hidden" id="detail-attachments"></div>
+          <button type="button" class="fr-btn fr-btn--secondary fr-mt-2v" id="btn-delete">Supprimer ce message</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="dgsi-footer"><div class="fr-container"><p>DGSI — communications internes sécurisées</p></div></footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/mail.js"></script>
+</body>
+</html>
